@@ -1,0 +1,13 @@
+; gerbv project: picture of the top of the AYAB Interface board, made from its Gerbers.
+; Used by the render command in scripts/geda/README.md. Layer paths are relative to this file.
+; gerbv draws layer 0 on top: holes and silkscreen in white, then the solder mask (inverted, so it
+; covers everything but its openings) as 86% black, then the openings in gold over the top copper.
+(gerbv-file-version! "2.0A")
+(define-layer! 0 (cons 'filename "../../ayab-interface/layout/gerber/ayab_rs.unplated-drill.cnc")(cons 'visible #t)(cons 'color #(65535 65535 65535))(cons 'alpha #(65535)))
+(define-layer! 1 (cons 'filename "../../ayab-interface/layout/gerber/ayab_rs.plated-drill.cnc")(cons 'visible #t)(cons 'color #(65535 65535 65535))(cons 'alpha #(65535)))
+(define-layer! 2 (cons 'filename "../../ayab-interface/layout/gerber/ayab_rs.topsilk.gbr")(cons 'visible #t)(cons 'color #(65535 65535 65535))(cons 'alpha #(65535)))
+(define-layer! 3 (cons 'filename "../../ayab-interface/layout/gerber/ayab_rs.topmask.gbr")(cons 'visible #t)(cons 'color #(0 0 0))(cons 'alpha #(56360))(cons 'inverted #t))
+(define-layer! 4 (cons 'filename "../../ayab-interface/layout/gerber/ayab_rs.topmask.gbr")(cons 'visible #t)(cons 'color #(51657 41634 19018))(cons 'alpha #(65535)))
+(define-layer! 5 (cons 'filename "../../ayab-interface/layout/gerber/ayab_rs.top.gbr")(cons 'visible #t)(cons 'color #(54998 54998 54998))(cons 'alpha #(65535)))
+(define-layer! -1 (cons 'filename ".")(cons 'color #(28270 27242 24672)))
+(set-render-type! 2)
