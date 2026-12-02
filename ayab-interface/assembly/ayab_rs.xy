@@ -1,5 +1,5 @@
 # PcbXY Version 1.0
-# Date: Mon Oct 26 10:02:22 2026 UTC
+# Date: Wed Dec  2 10:47:01 2026 UTC
 # Author: 
 # Title: AYAB-RS_G - PCB X-Y
 # RefDes, Description, Value, X, Y, rotation, top/bottom
@@ -54,7 +54,7 @@ R7,"0805_reflow_solder_2","5k",390.00,1530.00,0,top
 RN4,"ResArray_1206x4","unknown",4076.77,1076.54,270,top
 C5,"1206_reflow_solder_2","1_uF",8105.00,1375.00,0,top
 RN3,"ResArray_1206x4","unknown",3867.25,1569.61,270,top
-C6,"1206_reflow_solder_2","1_uF",3825.00,1425.00,180,top
+C6,"1206_reflow_solder_2","1_uF",4460.00,1100.00,180,top
 U3,"SO16W","unknown",4180.00,1390.00,270,top
 RN2,"ResArray_1206x4","unknown",8350.75,1078.46,270,top
 RN1,"ResArray_1206x4","unknown",8084.25,1583.46,270,top
