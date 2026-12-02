@@ -5,6 +5,7 @@
 
 - KH-910 connector J5A pin 7 (right sensor lace carriage signal, EOLR_LACE) no longer grounded, routed to D7 and D8 instead (see ayab-firmware#226)
 - Arduino AREF pin no longer connected to 5V
+- Expander decoupling improved: C6 moved next to U3 pin 16, and U2's 5V via moved so that its supply passes C5 first, to stop U3 (0x21) resetting when several solenoids switch on at once
 - Copper OSHW logo replaced with silkscreen-only version
 - Woolly Logic logo and PCB code removed
 - "AYAB Interface Rev G" board name and revision added to top silkscreen
